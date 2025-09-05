@@ -1,0 +1,2 @@
+[console_scripts]
+ccode = ccode.main:main
