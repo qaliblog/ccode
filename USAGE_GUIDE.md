@@ -6,17 +6,17 @@
 
 ```bash
 # Download and run the universal installer
-curl -fsSL https://raw.githubusercontent.com/your-repo/ccode/main/install_universal.sh | bash
+curl -fsSL https://raw.githubusercontent.com/qaliblog/ccode/main/install_universal.sh | bash
 ```
 
 ### **Alternative Installation Methods:**
 
 ```bash
 # Method 1: Direct download
-wget -O - https://raw.githubusercontent.com/your-repo/ccode/main/install_universal.sh | bash
+wget -O - https://raw.githubusercontent.com/qaliblog/ccode/main/install_universal.sh | bash
 
 # Method 2: Clone and install
-git clone https://github.com/your-repo/ccode.git
+git clone https://github.com/qaliblog/ccode.git
 cd ccode
 bash install_universal.sh
 
@@ -40,7 +40,7 @@ bash install_universal.sh
 
 ### **1. Install CCode:**
 ```bash
-curl -fsSL https://raw.githubusercontent.com/your-repo/ccode/main/install_universal.sh | bash
+curl -fsSL https://raw.githubusercontent.com/qaliblog/ccode/main/install_universal.sh | bash
 ```
 
 ### **2. Activate Environment:**
@@ -174,7 +174,7 @@ ccode chat           # Start interactive chat
 4. **Network issues:**
    ```bash
    # Download script manually and run locally
-   wget https://raw.githubusercontent.com/your-repo/ccode/main/install_universal.sh
+   wget https://raw.githubusercontent.com/qaliblog/ccode/main/install_universal.sh
    bash install_universal.sh
    ```
 
@@ -205,14 +205,14 @@ ccode chat           # Start interactive chat
 ```bash
 # Install Termux from F-Droid
 # Open Termux and run:
-curl -fsSL https://raw.githubusercontent.com/your-repo/ccode/main/install_universal.sh | bash
+curl -fsSL https://raw.githubusercontent.com/qaliblog/ccode/main/install_universal.sh | bash
 ```
 
 ### **iOS (iSH/Blink):**
 ```bash
 # Install iSH from App Store
 # Open iSH and run:
-curl -fsSL https://raw.githubusercontent.com/your-repo/ccode/main/install_universal.sh | bash
+curl -fsSL https://raw.githubusercontent.com/qaliblog/ccode/main/install_universal.sh | bash
 ```
 
 ## 🔒 **Security Notes**
